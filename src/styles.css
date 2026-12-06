@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  margin: 0;
+  background: #d8eed7;
+}
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 30px 15px;
+}
+.card {
+  background: white;
+  width: 100%;
+  max-width: 560px;
+  padding: 0 28px 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+.header {
+  background: linear-gradient(90deg, #0b2c4a, #1a4a8a);
+  margin: 0 -28px 20px;
+  padding: 22px 28px;
+  color: white;
+  text-align: center;
+}
+.header h1 {
+  margin: 0;
+  font-size: 26px;
+  color: white;
+}
+.header p {
+  margin: 4px 0 0;
+  color: #59dc8b;
+  font-weight: bold;
+  font-size: 18px;
+}
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+label {
+  display: block;
+  margin-top: 20px;
+  font-size: 15px;
+}
+input[type="range"] {
+  width: 100%;
+  margin: 10px 0 5px;
+  accent-color: #2bae5d;
+}
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+.tenure-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 12px 14px 16px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+.tenure-box label {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #0b2c4a;
+  font-weight: bold;
+}
+.tenure-box label:first-child {
+  margin-top: 0;
+}
+.hint {
+  display: block;
+  color: #888;
+  font-size: 12px;
+  margin-top: 4px;
+  margin-bottom: 6px;
+}
+.result {
+  background: #eaf6ee;
+  border: 1px solid #2bae5d;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 24px;
+  text-align: center;
+}
+.result h2 {
+  color: #0b2c4a;
+  font-size: 32px;
+  margin: 5px 0 12px;
+}
+.result .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-top: 1px solid #c8e6d2;
+}
+.apply-btn {
+  display: block;
+  width: 50%;
+  max-width: 300px;
+  margin: 16px auto 0 auto;
+  background: #2bae5d;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+}
+.apply-btn:hover {
+  background: #1a4a8a;
+}
+.note {
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+  margin-top: 16px;
+}
